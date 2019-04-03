@@ -1,0 +1,9 @@
+# Welcome to the eStoreHW1 wiki!
+### 이 프로젝트는 인터넷 상점 웹 사이트입니다.
+### Bootstrap, ApacheTiles, Spring을 이용하여 구현했습니다.
+<기능>
+1. 고객이나 관리자가 Product를 조회하고 상세 페이지를 볼 수 있음
+2. 관리자 혹은 회원이 로그인/로그아웃할 수 있음
+3. 관리자는 관리자 페이지에서 Product를 Update하거나 Delete, Add할 수 있음
+
+아래는 고객이 Product 조회 페이지에서 i 버튼 선택시, 제품 상세 페이지(Product Detail Page)로 이동하는 화면입니다.
