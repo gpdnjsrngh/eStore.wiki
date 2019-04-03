@@ -9,3 +9,4 @@
 아래는 고객이 Product 조회 페이지에서 i 버튼 선택시, 제품 상세 페이지(Product Detail Page)로 이동하는 화면입니다.
 ![image](https://user-images.githubusercontent.com/35183583/55462899-d7c6e300-5632-11e9-8e4d-e2813acff354.png)
 ![image](https://user-images.githubusercontent.com/35183583/55463325-c0d4c080-5633-11e9-896e-6e8389f02993.png)
+![image](https://user-images.githubusercontent.com/35183583/55463352-d21dcd00-5633-11e9-85ab-b2d2b9ab354b.png)
