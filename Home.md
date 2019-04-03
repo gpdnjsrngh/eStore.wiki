@@ -10,7 +10,7 @@
 ### [Products 조회 화면]
 ![image](https://user-images.githubusercontent.com/35183583/55463526-3b9ddb80-5634-11e9-9da7-41f8a254cd25.png)
 ### [노트북 i버튼 클릭시 화면]
-![image](https://user-images.githubusercontent.com/35183583/55463325-c0d4c080-5633-11e9-896e-6e8389f02993.png)
+![image](https://user-images.githubusercontent.com/35183583/55463573-54a68c80-5634-11e9-81f3-c148c5129180.png)
 ### [운동화 i버튼 클릭시 화면]
 ![image](https://user-images.githubusercontent.com/35183583/55463352-d21dcd00-5633-11e9-85ab-b2d2b9ab354b.png)
 ### [TV i버튼 클릭시 화면]
