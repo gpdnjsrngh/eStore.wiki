@@ -11,4 +11,7 @@
 ![image](https://user-images.githubusercontent.com/35183583/55462899-d7c6e300-5632-11e9-8e4d-e2813acff354.png)
 ### [노트북 i버튼 클릭시 화면]
 ![image](https://user-images.githubusercontent.com/35183583/55463325-c0d4c080-5633-11e9-896e-6e8389f02993.png)
+### [운동화 i버튼 클릭시 화면]
 ![image](https://user-images.githubusercontent.com/35183583/55463352-d21dcd00-5633-11e9-85ab-b2d2b9ab354b.png)
+### [TV i버튼 클릭시 화면]
+![image](https://user-images.githubusercontent.com/35183583/55463456-14dfa500-5634-11e9-8df6-506493f4c464.png)
